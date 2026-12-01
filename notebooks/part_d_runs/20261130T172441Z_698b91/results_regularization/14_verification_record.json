@@ -1,0 +1,40 @@
+{
+  "training_rows": 8823,
+  "training_positives": 1099,
+  "test_rows_only_counted": 2206,
+  "test_performance_computed": false,
+  "test_used_for_model_or_C_selection": false,
+  "each_training_row_has_one_outer_validation_prediction": true,
+  "predictor_count": 30,
+  "encoded_feature_count": 54,
+  "manual_metric_check_passed": true,
+  "confusion_matrix_metric_checks_passed": true,
+  "convergence_warning_policy": "raise error",
+  "other_warnings": [],
+  "outer_fold_selected_C": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.1,
+    "4": 0.01,
+    "5": 0.01
+  },
+  "final_training_selected_C": 1.0,
+  "C_at_grid_boundary": false,
+  "cv_sd_ddof": 0,
+  "python": "3.14.0",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.3.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "elapsed_seconds": 67.38,
+  "data_sha256": "514d9eedd38a1a39428c90a4242902e595be5c9465e511a01328ff31fa2ddd96",
+  "metadata_sha256": "04589dbd1ab43da13872ab9e6d5f2d9adc60fb724fee6097afd8f780611b38f0",
+  "split_reconstructed_as_documented": true
+}

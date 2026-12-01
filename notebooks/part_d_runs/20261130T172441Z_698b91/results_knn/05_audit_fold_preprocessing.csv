@@ -1,0 +1,6 @@
+outer_fold,fit_n,validation_n,fit_positive,validation_positive,scaler_fit_n,knn_fit_n,training_only_medians_verified,inner_folds_audited
+1,7058,1765,879,220,7058,7058,True,5
+2,7058,1765,879,220,7058,7058,True,5
+3,7058,1765,879,220,7058,7058,True,5
+4,7059,1764,880,219,7059,7059,True,5
+5,7059,1764,879,220,7059,7059,True,5

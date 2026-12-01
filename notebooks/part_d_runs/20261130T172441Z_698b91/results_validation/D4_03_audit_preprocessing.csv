@@ -1,0 +1,4 @@
+model,raw_predictors,scaler_training_rows,training_medians_verified,training_scaler_means_verified,class_weight,solver,max_iter,tol
+Full unpenalized logistic,30,8823,True,True,balanced,lbfgs,3000,1e-06
+L2 logistic,30,8823,True,True,balanced,lbfgs,3000,1e-06
+PCA + logistic,30,8823,True,True,balanced,lbfgs,3000,1e-06

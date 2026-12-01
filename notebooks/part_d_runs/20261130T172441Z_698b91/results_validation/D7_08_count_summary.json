@@ -1,0 +1,16 @@
+{
+  "selected_model_before_test": "Full unpenalized logistic",
+  "main_capacity": 0.1,
+  "test_people": 2206,
+  "test_positive": 275,
+  "main_selected": 221,
+  "main_true_positive": 91,
+  "main_false_positive": 130,
+  "main_false_negative": 184,
+  "main_recall": 0.33090909090909093,
+  "main_precision": 0.4117647058823529,
+  "rule_matched_slots": 957,
+  "rule_true_positive": 145,
+  "selected_model_true_positive_at_rule_capacity": 229,
+  "additional_true_positive_vs_rule": 84
+}

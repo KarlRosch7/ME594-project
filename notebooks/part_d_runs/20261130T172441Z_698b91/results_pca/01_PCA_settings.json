@@ -1,0 +1,33 @@
+{
+  "method": "PCA followed by unpenalized logistic regression",
+  "component_grid": [
+    2,
+    5,
+    10,
+    15,
+    20,
+    30,
+    40,
+    50,
+    53
+  ],
+  "primary_metric": "recall_at_10pct",
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "seed": 42,
+  "capacity": 0.1,
+  "rounding": "ceil",
+  "ties_in_predictions": "stable original row order",
+  "ties_in_component_selection": "smallest candidate component count",
+  "pca_svd_solver": "full",
+  "whiten": false,
+  "additional_scaling_after_Karl_preprocessing": false,
+  "dense_output_only_changes_storage": true,
+  "logistic_C": "infinity",
+  "class_weight": "balanced",
+  "logistic_solver": "lbfgs",
+  "max_iter": 3000,
+  "tol": 1e-06,
+  "reference": "same logistic regression without PCA and without penalization",
+  "holdout_performance_computed": false
+}

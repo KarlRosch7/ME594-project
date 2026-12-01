@@ -1,0 +1,26 @@
+{
+  "KNN_final_params": {
+    "knn__n_neighbors": 321,
+    "knn__p": 2,
+    "knn__weights": "distance"
+  },
+  "KNN_model_sha256": "1a6f106087ee64a70f86c2a325d44c996b357b105b722dab27adcf960266bb83",
+  "analysis_stage": "extension after original three-model holdout evaluation",
+  "capacities": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "encoded_features": 66,
+  "four_model_CV_summary_sha256": "07677d81aff083ec20ea0d5f1c41d4196c2b3614da04f1ea5f57c3e80443bccc",
+  "highest_training_CV_in_extended_pool_descriptive": "Full unpenalized logistic",
+  "historical_selected_model_unchanged": "Full unpenalized logistic",
+  "original_protocol_file_sha256": "1ce60bc42852a79a61b7cf797179d52d166c8bd91a28f9430c8e6d88bdd5d8b8",
+  "prior_test_results_already_known": true,
+  "settings_file_sha256": "721ddc97f6f18a708031721574f801884cd52d8c8f13d3fb931978d2dea3baa4",
+  "threshold_optimization_on_test": false,
+  "training_rule_medians": {
+    "age": 54.0,
+    "bmi": 27.42
+  }
+}

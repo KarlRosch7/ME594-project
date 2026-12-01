@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "1d758ab6f30b94f9a1835f4829805bded15f92b88c7914164e85250632076448",
+  "selected_model_before_test": "Full unpenalized logistic",
+  "model_selection_changed_after_test": false,
+  "test_performance_computed": true,
+  "test_used_for_tuning": false,
+  "test_used_for_threshold_optimization": false,
+  "prior_test_benchmark_access_disclosed": true,
+  "test_rows": 2206,
+  "test_positives": 275,
+  "frozen_model_files_unchanged": true,
+  "exact_same_slots_in_rule_comparison": true,
+  "test_prediction_rows_unique_and_complete": true,
+  "manual_selection_metric_check_passed": true,
+  "confusion_matrix_metric_checks_passed": true,
+  "Karl_fixed_rule_test_counts_reproduced": true,
+  "outer_folds_audited": 5,
+  "inner_folds_audited": 25,
+  "CV_sd_ddof": 0,
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.3.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  }
+}

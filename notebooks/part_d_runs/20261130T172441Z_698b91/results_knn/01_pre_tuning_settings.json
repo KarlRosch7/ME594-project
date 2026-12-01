@@ -1,0 +1,79 @@
+{
+  "algorithm": "brute",
+  "analysis_stage": "extension after original three-model holdout evaluation",
+  "candidate_count": 32,
+  "capacities": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "distance": "Minkowski p=1 Manhattan or p=2 Euclideann",
+  "grid": {
+    "knn__n_neighbors": [
+      641,
+      321,
+      161,
+      81,
+      41,
+      21,
+      11,
+      5
+    ],
+    "knn__p": [
+      2,
+      1
+    ],
+    "knn__weights": [
+      "uniform",
+      "distance"
+    ]
+  },
+  "inner_folds": 5,
+  "model": "KNN",
+  "n_jobs": 1,
+  "neighbor_distance_ties": "sklearn brute implementation with fixed training row order; version recorded",
+  "no_class_weight_or_resampling": true,
+  "original_protocol_file_sha256": "1ce60bc42852a79a61b7cf797179d52d166c8bd91a28f9430c8e6d88bdd5d8b8",
+  "original_selected_model_preserved": "Full unpenalized logistic",
+  "outer_folds": 5,
+  "preprocessing": "mode categorical/binary; full OHE drop=None; numeric median+StandardScaler; dummy/binary 0/1",
+  "prior_test_results_already_known": true,
+  "ranking": "ceil(q*n); stable original row order for exact score ties",
+  "raw_predictors": [
+    "gen_health",
+    "metro_status",
+    "high_chol",
+    "asthma_status",
+    "sex",
+    "education",
+    "income",
+    "race",
+    "smoker_status",
+    "sleep_cat",
+    "poor_phys_days",
+    "poor_ment_days",
+    "age",
+    "height_m",
+    "bmi",
+    "drinks_per_week",
+    "fruit_juice_daily",
+    "fruit_daily",
+    "fries_daily",
+    "veg_daily",
+    "diff_walk",
+    "depression",
+    "stroke_history",
+    "cost_barrier",
+    "heart_disease",
+    "arthritis",
+    "has_insurance",
+    "phys_active_30",
+    "high_bp",
+    "ecig_user"
+  ],
+  "seed": 42,
+  "selection_metric": "recall_at_10pct",
+  "selection_ties": "first GridSearchCV candidate: larger k, p=2, uniform in that order",
+  "shuffle": true,
+  "test_used_for_KNN_tuning": false
+}

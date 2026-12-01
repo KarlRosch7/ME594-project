@@ -1,0 +1,46 @@
+{
+  "training_rows": 8823,
+  "test_used_for_component_selection": false,
+  "test_performance_computed": false,
+  "same_outer_folds_as_baseline_and_L2": true,
+  "each_training_row_has_one_PCA_outer_prediction": true,
+  "OOF_three_model_alignment_verified": true,
+  "PCA_fitted_only_on_training_partitions": true,
+  "PCA_training_sample_count_and_means_checked_in_each_outer_fold": true,
+  "confusion_matrix_metric_checks_passed": true,
+  "other_warnings": [],
+  "outer_fold_selected_components": {
+    "1": 15,
+    "2": 40,
+    "3": 20,
+    "4": 20,
+    "5": 30
+  },
+  "final_training_selected_components": 30,
+  "selection_at_grid_boundary": false,
+  "numerical_checks": {
+    "same_preprocessing_max_abs_error": 0.0,
+    "full_PCA_reconstruction_max_abs_error": 2.4868995751603507e-14,
+    "mapped_logistic_scores_max_abs_error": 2.6645352591003757e-15,
+    "encoded_intercept_after_mapping": -0.8792635164841134,
+    "input_encoded_features": 54,
+    "selected_components": 30,
+    "retained_training_variance": 0.9246243542736995,
+    "components_removed": 24
+  },
+  "cv_sd_ddof": 0,
+  "elapsed_seconds": 55.26,
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.11.2",
+    "ipykernel": "7.3.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "data_sha256": "514d9eedd38a1a39428c90a4242902e595be5c9465e511a01328ff31fa2ddd96",
+  "metadata_sha256": "04589dbd1ab43da13872ab9e6d5f2d9adc60fb724fee6097afd8f780611b38f0"
+}

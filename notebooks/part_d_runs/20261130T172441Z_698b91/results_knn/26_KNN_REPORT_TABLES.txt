@@ -1,0 +1,43 @@
+PART D RESULTS — KNN
+
+Extension after the original three-model evaluation.
+Values below are proportions from 0 to 1; multiply by 100 for percent.
+SD describes five folds and is not a confidence interval.
+
+FINAL KNN CONFIGURATION
+{
+  "knn__n_neighbors": 321,
+  "knn__p": 2,
+  "knn__weights": "distance"
+}
+30 predictors; full one-hot encoding; 66 encoded columns.
+
+CV / TEST COMPARISON
+                    model  recall_at_10pct_mean  recall_at_10pct_sd  precision_at_10pct_mean  roc_auc_mean  roc_auc_sd  average_precision_mean  test_recall_at_10pct  test_precision_at_10pct  test_roc_auc  test_average_precision
+Full unpenalized logistic              0.361249            0.053754                 0.448588      0.836639    0.014729                0.408741              0.330909                 0.411765      0.815611                0.359622
+              L2 logistic              0.352138            0.045501                 0.437288      0.835973    0.014208                0.406230              0.330909                 0.411765      0.815753                0.359718
+           PCA + logistic              0.353952            0.043487                 0.439548      0.831518    0.014129                0.398984              0.305455                 0.380090      0.808661                0.347629
+                      KNN              0.335791            0.041473                 0.416949      0.823627    0.014444                0.376581              0.320000                 0.398190      0.802819                0.348034
+
+TEST CAPACITY
+                    model  capacity  selected_n  tp  fp  fn   recall  precision
+Full unpenalized logistic      0.05         111  51  60 224 0.185455   0.459459
+Full unpenalized logistic      0.10         221  91 130 184 0.330909   0.411765
+Full unpenalized logistic      0.20         442 147 295 128 0.534545   0.332579
+              L2 logistic      0.05         111  51  60 224 0.185455   0.459459
+              L2 logistic      0.10         221  91 130 184 0.330909   0.411765
+              L2 logistic      0.20         442 150 292 125 0.545455   0.339367
+           PCA + logistic      0.05         111  54  57 221 0.196364   0.486486
+           PCA + logistic      0.10         221  84 137 191 0.305455   0.380090
+           PCA + logistic      0.20         442 141 301 134 0.512727   0.319005
+                      KNN      0.05         111  53  58 222 0.192727   0.477477
+                      KNN      0.10         221  88 133 187 0.320000   0.398190
+                      KNN      0.20         442 142 300 133 0.516364   0.321267
+
+EQUAL CAPACITY: 957 SLOTS
+                    model  tp  fp  fn   recall  precision  additional_tp_vs_rule
+  Simplified age/BMI rule 145 812 130 0.527273   0.151515                      0
+Full unpenalized logistic 229 728  46 0.832727   0.239289                     84
+              L2 logistic 228 729  47 0.829091   0.238245                     83
+           PCA + logistic 228 729  47 0.829091   0.238245                     83
+                      KNN 229 728  46 0.832727   0.239289                     84

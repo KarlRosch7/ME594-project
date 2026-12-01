@@ -1,0 +1,3 @@
+model,n_encoded_features,coefficient_L2_norm,iterations
+Full unpenalized logistic,54,4.170358736349053,88
+L2 logistic,54,3.9239945588292473,100
